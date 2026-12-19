@@ -1,0 +1,24 @@
+
+# BPR 215 Ödev 4 – Öncelik Kuyruğu, Graflar ve Yapı Seçimi
+
+- Ders Kodu: BPR 215
+- Ders Adı: Veri Yapıları
+- Dönem: 2026-2027 Güz
+- Öğretim Elemanı: Öğr. Gör. Hüseyin Umut Yüksel
+- Ödev No: 4
+- Ödev Adı: Öncelik Kuyruğu, Graflar ve Yapı Seçimi
+- Öğrenci Adı Soyadı: Berrak Su Özcan
+- Öğrenci No: 250053422
+- Program: Bilgisayar Programcılığı
+- GitHub Kullanıcı Adı: GITHUB_KULLANICI_ADIN
+- GitHub Repo Linki: REPO_LINKI
+
+## Projenin Çalıştırılması
+
+Proje Java kullanılarak geliştirilmiştir.
+
+IntelliJ IDEA üzerinden proje açılır.
+Main.java dosyası çalıştırılarak simülasyon başlatılır.
+
+Proje içerisinde özel MinHeap yapısı, NeighborhoodGraph,
+BFS, DFS ve en kısa yol algoritmaları kullanılmıştır.
