@@ -10,8 +10,8 @@
 - Öğrenci Adı Soyadı: Berrak Su Özcan
 - Öğrenci No: 250053422
 - Program: Bilgisayar Programcılığı
-- GitHub Kullanıcı Adı: GITHUB_KULLANICI_ADIN
-- GitHub Repo Linki: REPO_LINKI
+- GitHub Kullanıcı Adı: berraksuozcann
+- GitHub Repo Linki: https://github.com/berraksuozcann/bpr215-odev4-250053422
 
 ## Projenin Çalıştırılması
 
