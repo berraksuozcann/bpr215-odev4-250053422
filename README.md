@@ -22,3 +22,18 @@ Main.java dosyası çalıştırılarak simülasyon başlatılır.
 
 Proje içerisinde özel MinHeap yapısı, NeighborhoodGraph,
 BFS, DFS ve en kısa yol algoritmaları kullanılmıştır.
+## Kullanılan Veri Yapıları
+
+- MinHeap: Arıza taleplerini önceliğe göre sıralamak için.
+- HashMap: Mahallelerin komşuluk listesini tutmak için.
+- ArrayList: Talepleri ve komşuları saklamak için.
+- ArrayDeque: BFS algoritmasında kuyruk olarak.
+- HashSet: Ziyaret edilen mahalleleri takip etmek için.
+- TreeMap: Öncelik sayılarını sıralı göstermek için.
+
+## Algoritmalar
+
+- BFS
+- DFS
+- En kısa yol arama
+- Heap yukarı ve aşağı taşıma
